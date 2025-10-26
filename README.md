@@ -8,6 +8,7 @@
 
 ## ✨ Overview
 This script automates image collection from Pinterest boards or collections.  
+
 It reads URLs from `links.txt`, logs into Pinterest once (optional), scrolls each page to load all pins, extracts high-resolution image links, and downloads them into organized folders inside `./output/`.
 
 ---
