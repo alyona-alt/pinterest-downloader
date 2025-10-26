@@ -1,6 +1,6 @@
 # Pinterest Batch Downloader
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue) ![Selenium](https://img.shields.io/badge/Selenium-Automation-green) ![Requests](https://img.shields.io/badge/Requests-Image%20Download-lightgrey) ![License](https://img.shields.io/badge/License-MIT-lightgrey)
+![Python](https://img.shields.io/badge/Python-3.10+-blue) ![Selenium](https://img.shields.io/badge/Selenium-Automation-green) ![Requests](https://img.shields.io/badge/Requests-Image%20Download-lightgrey)
 
 > Download high-quality Pinterest images from multiple boards automatically.
 
